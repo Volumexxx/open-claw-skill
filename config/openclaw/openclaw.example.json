@@ -1,0 +1,11 @@
+{
+  "skills": {
+    "load": {
+      "watch": true,
+      "watchDebounceMs": 250,
+      "extraDirs": [
+        "G:/Projects/open-claw-skill/skills"
+      ]
+    }
+  }
+}
